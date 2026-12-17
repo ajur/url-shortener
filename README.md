@@ -2,13 +2,16 @@
 
 Web application that takes a URL as an input and generates a “short-url” for it (similar to bitly.com). Output URL should be short, readable and able to be easily copy-pasted by users.
 
+> [!CAUTION]
+> **This repository is archived and no longer maintained.**
+> It contains older code and example projects kept here for reference only. It won't receive updates, fixes or dependency upgrades, so it may use outdated libraries with known security vulnerabilities. Use at your own risk, and don't use it in production without reviewing and updating it first.
+
 Constraints:
 
 - URL parameters should be considered part of the URL uniqueness test.
 - A generated short URL should expire if not accessed for 14 or more days
 - Persist data in data store
 - Handle error cases
-
 
 ## live app
 
